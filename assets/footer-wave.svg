@@ -1,0 +1,28 @@
+<svg width="1200" height="100" viewBox="0 0 1200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 45 C 220 10, 420 85, 650 45 C 880 5, 1040 75, 1200 40 L 1200 100 L 0 100 Z" fill="url(#waveGrad2)">
+    <animate attributeName="d"
+      values="M0 45 C 220 10, 420 85, 650 45 C 880 5, 1040 75, 1200 40 L 1200 100 L 0 100 Z;
+              M0 55 C 240 85, 440 15, 660 50 C 890 80, 1050 10, 1200 50 L 1200 100 L 0 100 Z;
+              M0 45 C 220 10, 420 85, 650 45 C 880 5, 1040 75, 1200 40 L 1200 100 L 0 100 Z"
+      dur="9s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 60 C 260 90, 480 25, 720 60 C 940 90, 1080 35, 1200 62 L 1200 100 L 0 100 Z" fill="url(#waveGrad)">
+    <animate attributeName="d"
+      values="M0 60 C 260 90, 480 25, 720 60 C 940 90, 1080 35, 1200 62 L 1200 100 L 0 100 Z;
+              M0 50 C 260 20, 480 88, 720 52 C 940 20, 1080 82, 1200 50 L 1200 100 L 0 100 Z;
+              M0 60 C 260 90, 480 25, 720 60 C 940 90, 1080 35, 1200 62 L 1200 100 L 0 100 Z"
+      dur="7s" repeatCount="indefinite"/>
+  </path>
+</svg>
