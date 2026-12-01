@@ -14,28 +14,26 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=krrish-1-0&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge)](https://github.com/krrish-1-0)
 [![GitHub Followers](https://img.shields.io/github/followers/krrish-1-0?label=FOLLOWERS&style=for-the-badge&color=0ea5e9&logo=github)](https://github.com/krrish-1-0?tab=followers)
-[![Public Repos](https://img.shields.io/badge/REPOSITORIES-15%2B-10b981?style=for-the-badge&logo=git&logoColor=white)](https://github.com/krrish-1-0?tab=repositories)
+[![Public Repos](https://img.shields.io/badge/REPOSITORIES-17%2B-10b981?style=for-the-badge&logo=git&logoColor=white)](https://github.com/krrish-1-0?tab=repositories)
 [![Email](https://img.shields.io/badge/CONTACT-EMAIL-f43f5e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaptankrrish102030@gmail.com)
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</div>
 
-## ⚡ Engineering Profile
+## ⚡ Neural Core & Engineering Profile
 
-```yaml
-name: Kaptan Krrish
-handle: "@krrish-1-0"
-role: AI Systems Architect • Full-Stack Engineer • ML & Data Builder
-focus:
-  - Autonomous AI Agents, RAG & Live-Cited Search Engines
-  - Retail & Financial Decision Intelligence (Churn, CLV, Forecasting, NL2SQL)
-  - High-Craft Interactive Web Apps (React, TypeScript, Vite, Tailwind, Canvas/WebAudio)
-currently_building: Multi-agent AI pipelines & production decision platforms
-open_to: High-impact AI/ML, Full-Stack & Data Engineering collaborations
-```
+<div align="center">
+  <img src="./assets/terminal-card.svg" alt="Kaptan Krrish Terminal Profile" width="100%" />
+</div>
 
----
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</div>
 
 ## 🐍 Contribution Grid
 
@@ -47,26 +45,56 @@ open_to: High-impact AI/ML, Full-Stack & Data Engineering collaborations
   </picture>
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</div>
 
-## 🚀 Flagship Projects
+## 🚀 Flagship Repositories
+
+<div align="center">
+  <a href="https://github.com/krrish-1-0/retail-ai-decision-platform">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krrish-1-0&repo=retail-ai-decision-platform&theme=tokyo-night&hide_border=true" alt="retail-ai-decision-platform" />
+  </a>
+  <a href="https://github.com/krrish-1-0/NEXUS-AGENTS">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krrish-1-0&repo=NEXUS-AGENTS&theme=tokyo-night&hide_border=true" alt="NEXUS-AGENTS" />
+  </a>
+  <br/>
+  <a href="https://github.com/krrish-1-0/lumina-ai-search">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krrish-1-0&repo=lumina-ai-search&theme=tokyo-night&hide_border=true" alt="lumina-ai-search" />
+  </a>
+  <a href="https://github.com/krrish-1-0/QUANTUM_RAG">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krrish-1-0&repo=QUANTUM_RAG&theme=tokyo-night&hide_border=true" alt="QUANTUM_RAG" />
+  </a>
+  <br/>
+  <a href="https://github.com/krrish-1-0/blackboard-studio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krrish-1-0&repo=blackboard-studio&theme=tokyo-night&hide_border=true" alt="blackboard-studio" />
+  </a>
+  <a href="https://github.com/krrish-1-0/prana-sanctuary">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krrish-1-0&repo=prana-sanctuary&theme=tokyo-night&hide_border=true" alt="prana-sanctuary" />
+  </a>
+</div>
+
+<br/>
 
 | Project | Domain | Architecture & Highlights | Stack |
 | :--- | :--- | :--- | :--- |
 | [**retail-ai-decision-platform**](https://github.com/krrish-1-0/retail-ai-decision-platform) | AI & Decision Intelligence | End-to-end retail intelligence platform for Churn prediction, Demand Forecasting, CLV, Anomaly Detection & **NL2SQL** | `Python` `FastAPI` `Streamlit` `ML` |
+| [**NEXUS-AGENTS**](https://github.com/krrish-1-0/NEXUS-AGENTS) | Autonomous AI Swarm | Concurrent multi-agent workflow engine (Atlas, Vulcan, Nova, Aegis) with interactive mission control studio | `Python` `Multi-Agent` `HTML/JS` |
 | [**lumina-ai-search**](https://github.com/krrish-1-0/lumina-ai-search) | AI Search Engine | Real-time AI search engine delivering synthesized answers with **live web citations** | `Python` `React` `FastAPI` `Streamlit` |
+| [**QUANTUM_RAG**](https://github.com/krrish-1-0/QUANTUM_RAG) | RAG Knowledge Engine | Autonomous retrieval-augmented generation pipeline & web interface | `Python` `RAG` `LLM` |
 | [**blackboard-studio**](https://github.com/krrish-1-0/blackboard-studio) | Productivity & Canvas | **ObsidianBoard** — Infinite 2D blackboard & rich-text color-coded notes studio with offline persistence & PDF export | `TypeScript` `React` `Vite` `IndexedDB` |
 | [**prana-sanctuary**](https://github.com/krrish-1-0/prana-sanctuary) | Audio & Visualization | Real-time synchronized voice guidance, procedural Web Audio soundscapes & 60fps sacred-geometry breath visualizer | `TypeScript` `React` `Web Audio API` |
 | [**ledgerroom-accounting-studio**](https://github.com/krrish-1-0/ledgerroom-accounting-studio) | FinTech & EdTech | Interactive financial accounting studio featuring practice labs, ledger simulations & formula engines | `TypeScript` `React` `Tailwind` |
 | [**voxrep-voice-workout**](https://github.com/krrish-1-0/voxrep-voice-workout) | Voice AI & Fitness | Hands-free voice-controlled workout tracker powered by browser speech recognition | `JavaScript` `React` `Web Speech API` |
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</div>
 
 ## 🛠️ Tech Stack & Arsenal
 
 <div align="center">
 
-### Core Languages & Frameworks
 [![Tech Stack](https://skillicons.dev/icons?i=python,ts,js,react,fastapi,tailwind,vite,html,css,nodejs,git,github,vscode&theme=dark)](https://skillicons.dev)
 
 <br/>
@@ -81,7 +109,9 @@ open_to: High-impact AI/ML, Full-Stack & Data Engineering collaborations
 
 </div>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</div>
 
 ## 📊 GitHub Analytics & Trophies
 
@@ -92,6 +122,10 @@ open_to: High-impact AI/ML, Full-Stack & Data Engineering collaborations
 </div>
 
 <br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=krrish-1-0&theme=tokyo_night" alt="Profile Summary" width="100%" />
+</div>
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=krrish-1-0&show_icons=true&theme=tokyo-night&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
@@ -106,7 +140,7 @@ open_to: High-impact AI/ML, Full-Stack & Data Engineering collaborations
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=krrish-1-0&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="100%" />
 </div>
 
----
+<br/>
 
 <div align="center">
   <img src="./assets/footer-wave.svg" alt="Footer Wave" width="100%" />
