@@ -14,7 +14,7 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=krrish-1-0&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge)](https://github.com/krrish-1-0)
 [![GitHub Followers](https://img.shields.io/github/followers/krrish-1-0?label=FOLLOWERS&style=for-the-badge&color=0ea5e9&logo=github)](https://github.com/krrish-1-0?tab=followers)
-[![Public Repos](https://img.shields.io/badge/REPOSITORIES-17%2B-10b981?style=for-the-badge&logo=git&logoColor=white)](https://github.com/krrish-1-0?tab=repositories)
+[![Public Repos](https://img.shields.io/badge/REPOSITORIES-29%2B-10b981?style=for-the-badge&logo=git&logoColor=white)](https://github.com/krrish-1-0?tab=repositories)
 [![Email](https://img.shields.io/badge/CONTACT-EMAIL-f43f5e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaptankrrish102030@gmail.com)
 
 </div>
@@ -78,6 +78,8 @@
 
 | Project | Domain | Architecture & Highlights | Stack |
 | :--- | :--- | :--- | :--- |
+| [**book-mode-reader**](https://github.com/krrish-1-0/book-mode-reader) | Reading & Productivity | **BookMode** — Full-screen distraction-free reader & hardcover PDF book opener with 3D page flipping, Hindi/English typography, thumbnails, read-aloud & Chrome/Edge extension | `React` `Vite` `pdf.js` `Extension` |
+| [**my-website-profiles**](https://github.com/krrish-1-0/my-website-profiles) | Directory & Launchpad | **Website Profiles Hub** — Central Bento launchpad indexing all live websites, AI tools, and creator apps | `HTML` `CSS` `JavaScript` |
 | [**retail-ai-decision-platform**](https://github.com/krrish-1-0/retail-ai-decision-platform) | AI & Decision Intelligence | End-to-end retail intelligence platform for Churn prediction, Demand Forecasting, CLV, Anomaly Detection & **NL2SQL** | `Python` `FastAPI` `Streamlit` `ML` |
 | [**NEXUS-AGENTS**](https://github.com/krrish-1-0/NEXUS-AGENTS) | Autonomous AI Swarm | Concurrent multi-agent workflow engine (Atlas, Vulcan, Nova, Aegis) with interactive mission control studio | `Python` `Multi-Agent` `HTML/JS` |
 | [**lumina-ai-search**](https://github.com/krrish-1-0/lumina-ai-search) | AI Search Engine | Real-time AI search engine delivering synthesized answers with **live web citations** | `Python` `React` `FastAPI` `Streamlit` |
